@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "344790264257",
+    "project_id": "pampraktikumfirebase-fcc39",
+    "storage_bucket": "pampraktikumfirebase-fcc39.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344790264257:android:668f0100c734cf0937e740",
+        "android_client_info": {
+          "package_name": "com.restu.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVjWzkUO8a9t67Le9BvNy6OeotBjomV4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
