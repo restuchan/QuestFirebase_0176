@@ -3,14 +3,19 @@ package com.restu.firebase.view.controlNavigasi
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.restu.firebase.view.DetailSiswaScreen
+import com.restu.firebase.view.EditSiswaScreen
 import com.restu.firebase.view.EntrySiswaScreen
 import com.restu.firebase.view.HomeScreen
-import com.restu.firebase.view.route.DestinasiDetail
-import com.restu.firebase.view.route.DestinasiEntry
-import com.restu.firebase.view.route.DestinasiHome
+import com.example.firebase.view.route.DestinasiDetail
+import com.example.firebase.view.route.DestinasiEdit
+import com.example.firebase.view.route.DestinasiEntry
+import com.example.firebase.view.route.DestinasiHome
 
 @Composable
 fun DataSiswaApp(
@@ -19,6 +24,7 @@ fun DataSiswaApp(
 ) {
     HostNavigasi(navController = navController, modifier = modifier)
 }
+
 @Composable
 fun HostNavigasi(
     navController: NavHostController,
@@ -42,5 +48,14 @@ fun HostNavigasi(
                 navigateBack = { navController.navigate(DestinasiHome.route) }
             )
         }
-    }
-}
+        composable(
+            DestinasiDetail.routeWithArgs,
+            arguments = listOf(navArgument(DestinasiDetail.itemIdArg) {
+                type = NavType.StringType
+            })
+        ) {
+            DetailSiswaScreen(
+                navigateToEditItem = { navController.navigate("${DestinasiEdit.route}/$it") },
+                navigateBack = { navController.navigate(DestinasiHome.route) }
+            )
+        }
