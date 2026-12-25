@@ -14,5 +14,8 @@
     <string name="retry">Coba Lagi</string>
     <string name="update">Edit Siswa</string>
     <string name="delete">Hapus</string>
+    <string name="nama1">Nama</string>
+    <string name="alamat1">Alamat</string>
+    <string name="telpon1">Telepon</string>
 
 </resources>
