@@ -19,5 +19,6 @@
     <string name="telpon1">Telepon</string>
     <string name="attention">Perhatian</string>
     <string name="tanya">Apakah anda yakin ingin menghapus data ini?</string>
-
+    <string name="no">Tidak</string>
+    <string name="yes">Ya</string>
 </resources>
