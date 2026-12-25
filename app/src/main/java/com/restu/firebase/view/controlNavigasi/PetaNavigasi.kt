@@ -12,10 +12,10 @@ import com.restu.firebase.view.DetailSiswaScreen
 import com.restu.firebase.view.EditSiswaScreen
 import com.restu.firebase.view.EntrySiswaScreen
 import com.restu.firebase.view.HomeScreen
-import com.example.firebase.view.route.DestinasiDetail
-import com.example.firebase.view.route.DestinasiEdit
-import com.example.firebase.view.route.DestinasiEntry
-import com.example.firebase.view.route.DestinasiHome
+import com.restu.firebase.view.route.DestinasiDetail
+import com.restu.firebase.view.route.DestinasiEdit
+import com.restu.firebase.view.route.DestinasiEntry
+import com.restu.firebase.view.route.DestinasiHome
 
 @Composable
 fun DataSiswaApp(
